@@ -1,0 +1,6 @@
+{
+  "name": "51st Colombo Scout Troop Management System",
+  "description": "A comprehensive administration dashboard for the 51st Colombo Scout Troop to manage scouts, ranks, patrols, badges, attendance, and track real-time administrative logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

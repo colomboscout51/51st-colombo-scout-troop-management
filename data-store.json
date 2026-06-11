@@ -1,0 +1,72 @@
+{
+  "scouts": [
+    {
+      "id": "51-101",
+      "firstName": "Nirmal",
+      "lastName": "Perera",
+      "patrol": "Salalihini",
+      "rank": "President's Award",
+      "badges": ["firstaid", "pioneer", "swimmer", "explorer"],
+      "dob": "2010-04-12",
+      "joinedDate": "2021-02-15",
+      "phone": "+94 77 123 4567",
+      "status": "Active",
+      "role": "Patrol Leader",
+      "email": "nirmal.scout@example.com",
+      "parentContact": "+94 77 111 2222"
+    },
+    {
+      "id": "51-102",
+      "firstName": "Sandun",
+      "lastName": "Silva",
+      "patrol": "Eagle",
+      "rank": "Scout Master's Award",
+      "badges": ["firstaid", "backwoodsman", "swimmer"],
+      "dob": "2011-08-20",
+      "joinedDate": "2022-01-10",
+      "phone": "+94 71 987 6543",
+      "status": "Active",
+      "role": "Patrol Leader",
+      "email": "colombo.scout51@gmail.com",
+      "parentContact": "+94 71 888 9999"
+    }
+  ],
+  "patrols": [
+    { "id": "p-1", "name": "Salalihini", "color": "#800000", "description": "Traditional school heritage house colors." },
+    { "id": "p-2", "name": "Woodpecker", "color": "#10b981", "description": "Masters of environment and pioneering." },
+    { "id": "p-3", "name": "Eagle", "color": "#3b82f6", "description": "Elite scouts focused on pioneering." }
+  ],
+  "badges": [
+    { "id": "firstaid", "name": "First Aid", "category": "Efficiency", "icon": "HeartPulse", "description": "CPR and first aid training." },
+    { "id": "pioneer", "name": "Pioneer", "category": "Outdoor", "icon": "Hammer", "description": "Master knots and lashings." },
+    { "id": "swimmer", "name": "Swimmer", "category": "Efficiency", "icon": "Waves", "description": "Water safety and rescue." }
+  ],
+  "attendanceEvents": [],
+  "adminLogs": [],
+  "users": [
+    {
+      "username": "Dineth_Jayasuriya",
+      "password": "Jayasuriya@2026",
+      "role": "admin",
+      "name": "Dineth Jayasuriya",
+      "email": "dineth.j@example.com",
+      "phone": "+94 77 555 1122",
+      "nic": "200109520412",
+      "approved": true,
+      "status": "approved"
+    }
+  ],
+  "eLibraryFiles": [],
+  "albums": [],
+  "chatMessages": [],
+  "reports": [],
+  "alerts": [],
+  "driveStorageFull": false,
+  "logoConfig": {
+    "type": "badge",
+    "text": "51",
+    "bgColor": "#3c080e",
+    "textColor": "#f59e0b",
+    "iconName": "Compass"
+  }
+}

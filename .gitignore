@@ -6,10 +6,3 @@ coverage/
 *.log
 .env*
 !.env.example
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-uploads/
-.turbo/

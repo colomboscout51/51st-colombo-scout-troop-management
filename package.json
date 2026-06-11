@@ -1,7 +1,7 @@
 {
-  "name": "react-example",
+  "name": "51st-colombo-scout-troop-management",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
